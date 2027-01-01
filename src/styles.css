@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-ink: #07090c;
+  --color-tank: #0c1210;
+  --color-panel: #101816;
+  --color-line: #24312b;
+  --color-mist: #e7f6ef;
+  --color-foam: #8aa396;
+  --color-phosphor: #3ddc97;
+  --color-glow: #14382c;
+  --color-arm: #173028;
+  --color-arm-live: #1c4336;
+  --color-arm-hot: #246b52;
+  --color-belly: #10241d;
+  --color-sucker: #07110e;
+
+  --radius-card: 1rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-mono);
+    background: var(--color-ink);
+    color: var(--color-mist);
+    line-height: 1.5;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-phosphor);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+.tank {
+  background: radial-gradient(
+    ellipse 58% 46% at 48% 30%,
+    var(--color-glow) 0%,
+    transparent 70%
+  );
+}
+
+.tap {
+  transition: scale 150ms ease-out;
+}
+
+.tap:active {
+  scale: 0.96;
+}
+
+.mantle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: breathe 7s ease-in-out infinite;
+}
+
+.arm {
+  transform-box: view-box;
+  animation-name: sway;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.spot {
+  animation: chromatophore 5.5s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.018);
+  }
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+@keyframes chromatophore {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mantle,
+  .arm,
+  .spot {
+    animation: none;
+  }
+}

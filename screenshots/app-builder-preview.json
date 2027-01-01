@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Octant",
+      "hasCanvas": false,
+      "bodyTextLen": 2151,
+      "bodyTextHash": "eb1483303fabd03873b794d39a20892ac78e45d5650cf13520a211ee268a02c9",
+      "bodyTextPrefix": "OCTANT What your bots actually did. ET Pulled Dec 23, 12:40 AM. ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Octant",
+      "hasCanvas": false,
+      "bodyTextLen": 2229,
+      "bodyTextHash": "1b4d855244a5fb650f6cfba7953ea9b850a9afdfc77f6fc89d9a153ba64af979",
+      "bodyTextPrefix": "OCTANT What your bots actually did. 00:44 ET Pulled Dec 23, 12:4",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
